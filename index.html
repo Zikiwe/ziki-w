@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f5ff" />
+  <meta name="description" content="ZIKI W — the student marketplace for UNIZIK." />
+  <title>ZIKI W | UNIZIK Student Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ad-ribbon" aria-label="ZIKI W sponsored advertisements">
+    <button class="ad-ribbon-main" id="adOpen" type="button" aria-label="Open current advertisement">
+      <span class="ad-brand">ZIKI W <small>ADSPACE</small></span><span class="ad-tag" id="adTag">SPONSORED</span>
+      <span class="ad-copy"><strong id="adTitle">Fresh campus finds.</strong><small id="adBody">Discover products and services from student sellers.</small></span>
+      <span class="ad-seller" id="adSeller">Campus sellers</span><span class="ad-count" id="adCount">1 / 3</span>
+    </button>
+    <button class="ad-pause" id="adPause" type="button" aria-label="Pause or resume adverts">Pause</button>
+    <span class="ad-progress-track"><span id="adProgress"></span></span>
+  </div>
+  <div class="announcement"><span class="announcement-dot"></span> Your campus. Your marketplace. <strong>Welcome to ZIKI W.</strong></div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ZIKI W home">
+      <span class="brand-mark"><span class="brand-bag">▱</span><span class="brand-ziki">ZIKI</span><span class="brand-w">w</span></span>
+      <span class="brand-caption">THE UNIZIK MARKETPLACE</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#categories">Explore</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#services">Student services</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Open search">⌕</button>
+      <button class="login-button" data-open-auth="login">Log in</button>
+      <button class="primary-button small" data-open-auth="signup">Join ZIKI <span>↗</span></button>
+      <button class="menu-button" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#categories">Explore categories</a>
+    <a href="#how-it-works">How it works</a>
+    <a href="#services">Student services</a>
+    <button data-open-auth="login">Log in</button>
+    <button data-open-auth="signup">Create account</button>
+  </div>
+
+  <main id="publicMain">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-icon">✳</span> MADE FOR THE UNIZIK COMMUNITY</div>
+        <h1>Campus life,<br><span>made easier.</span></h1>
+        <p class="hero-text">Find what you need. Sell what you make. Book trusted student services — all in one campus marketplace.</p>
+        <div class="hero-buttons">
+          <a class="primary-button" href="#categories">Explore marketplace <span>↗</span></a>
+          <button class="secondary-button" data-open-auth="signup">Start selling <span>＋</span></button>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>U</span><span>Z</span><span>W</span></div>
+          <p><strong>Built around student life.</strong><br><small>For the UNIZIK community</small></p>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="hero-note note-top"><span class="note-icon">✦</span><span>Discover campus<br>favourites</span></div>
+        <div class="hero-phone">
+          <div class="phone-top"><span>9:41</span><span>●●●</span></div>
+          <div class="phone-brand"><span class="mini-logo">Z</span><strong>Good afternoon!</strong><span class="tiny-bell">♧</span></div>
+          <div class="phone-search">⌕ <span>What are you looking for?</span></div>
+          <div class="phone-label">EXPLORE CATEGORIES</div>
+          <div class="phone-cats">
+            <div><i class="cat-emoji food">☕</i><b>Food</b></div>
+            <div><i class="cat-emoji fashion">✿</i><b>Fashion</b></div>
+            <div><i class="cat-emoji beauty">✧</i><b>Beauty</b></div>
+            <div><i class="cat-emoji tech">⌘</i><b>Gadgets</b></div>
+          </div>
+          <div class="phone-featured"><div><small>STUDENT FAVOURITE</small><b>Little finds.<br>Big convenience.</b></div><span>✳</span></div>
+          <div class="phone-bottom"><span>⌂</span><span>♡</span><span>▤</span><span>◉</span></div>
+        </div>
+        <div class="hero-note note-bottom"><span class="note-check">✓</span><span>Shop. Book. Connect.<br><strong>All on campus.</strong></span></div>
+        <div class="floating-star star-one">✳</div><div class="floating-star star-two">✦</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span class="strip-icon">◎</span><span><strong>Student-focused</strong><small>Made for campus needs</small></span></div>
+      <div><span class="strip-icon lavender">♧</span><span><strong>Shop & sell</strong><small>One account, both sides</small></span></div>
+      <div><span class="strip-icon pink">♡</span><span><strong>Services too</strong><small>Find student talent</small></span></div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <div><div class="eyebrow">YOUR CAMPUS, YOUR CHOICE</div><h2>What are you <span>looking for?</span></h2></div>
+        <a class="text-link" href="#all-categories">View all categories <span>↗</span></a>
+      </div>
+      <div class="category-grid" id="all-categories">
+        <button class="category-card category-food" data-category="Food"><span class="category-art">☕</span><span><b>Food & Drinks</b><small>Meals, snacks and more</small></span><i>↗</i></button>
+        <button class="category-card category-fashion" data-category="Fashion & Thrift"><span class="category-art">✿</span><span><b>Fashion & Thrift</b><small>Fits, shoes and accessories</small></span><i>↗</i></button>
+        <button class="category-card category-beauty" data-category="Hair & Beauty"><span class="category-art">✧</span><span><b>Hair & Beauty</b><small>Look and feel your best</small></span><i>↗</i></button>
+        <button class="category-card category-tech" data-category="Gadgets"><span class="category-art">⌘</span><span><b>Gadgets</b><small>Tech and accessories</small></span><i>↗</i></button>
+        <button class="category-card category-hostel" data-category="Hostel Essentials"><span class="category-art">⌂</span><span><b>Hostel Essentials</b><small>Everyday campus needs</small></span><i>↗</i></button>
+        <button class="category-card category-services" data-category="Student Services"><span class="category-art">✳</span><span><b>Student Services</b><small>Skills, talent and expertise</small></span><i>↗</i></button>
+      </div>
+    </section>
+
+    <section class="feature-band" id="how-it-works">
+      <div class="feature-intro"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Campus shopping<br>without the <span>stress.</span></h2><p>Whether you're buying, selling or booking a service, ZIKI W keeps your campus connections in one place.</p><a href="#" class="text-link" data-open-auth="signup">Get started <span>↗</span></a></div>
+      <div class="steps">
+        <div class="step"><span class="step-number">01</span><div class="step-icon">◉</div><div><h3>Create your account</h3><p>Join with one account. Browse as a buyer and activate seller mode when you're ready.</p></div></div>
+        <div class="step"><span class="step-number">02</span><div class="step-icon lavender">⌕</div><div><h3>Find your thing</h3><p>Explore products, discover student businesses or book a service.</p></div></div>
+        <div class="step"><span class="step-number">03</span><div class="step-icon pink">♡</div><div><h3>Connect & get it</h3><p>Choose ZIKI checkout or contact the seller. Arrange campus pickup or delivery.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading">
+        <div><div class="eyebrow">MORE THAN A MARKETPLACE</div><h2>Student skills deserve <span>the spotlight.</span></h2><p class="heading-subtitle">Find talented people around campus or turn your skills into a service students can book.</p></div>
+      </div>
+      <div class="service-pills"><span>🎨 Graphics & design</span><span>💇 Hair, nails & makeup</span><span>📸 Photography</span><span>💻 Tech & coding</span><span>✍️ Writing & scripts</span><span>📚 Tutoring</span><span>🧵 Fashion & tailoring</span><span>🧺 Laundry & errands</span></div>
+    </section>
+
+    <section class="seller-cta">
+      <div class="seller-cta-shape">✳</div>
+      <div><div class="eyebrow">HAVE SOMETHING TO OFFER?</div><h2>Your hustle belongs <span>here.</span></h2><p>Open your student shop or list a service and let the campus find you.</p></div>
+      <button class="light-button" data-open-auth="signup">Become a seller <span>↗</span></button>
+    </section>
+
+    <section class="bottom-note">
+      <div class="bottom-logo">ZIKI<span>w</span></div>
+      <p>One campus. Many possibilities.</p>
+      <span class="bottom-spark">✳</span>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© <span id="year"></span> ZIKI W</span><span>Made for the UNIZIK community</span><a href="#top">Back to top ↑</a></footer>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true">
+    <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <div class="modal-logo">ZIKI<span>w</span></div>
+      <div class="eyebrow">YOUR CAMPUS MARKETPLACE</div>
+      <h2 id="modalTitle">Join the community.</h2>
+      <p id="modalDescription">Create one account to shop, sell and book services on ZIKI W.</p>
+      <form id="authForm">
+        <label for="fullName" id="nameLabel">Full name</label>
+        <input id="fullName" name="fullName" type="text" placeholder="Enter your name" autocomplete="name" />
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+        <label for="accountRole" id="roleLabel">I want to join as</label>
+        <select id="accountRole" name="role"><option value="buyer">Buyer</option><option value="seller">Buyer & seller</option></select>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="At least 6 characters" required minlength="6" autocomplete="new-password" />
+        <button class="primary-button form-submit" type="submit" id="authSubmit">Create account <span>↗</span></button>
+      <button type="button" id="forgotPassword" class="login-button" style="margin-top:12px">Forgot password?</button>
+      </form>
+      <p class="modal-switch" id="modalSwitch">Already have an account? <button type="button" data-open-auth="login">Log in</button></p>
+      <p class="demo-note">Secure ZIKI W account. Your information is protected by Supabase.</p>
+    </div>
+  </div>
+
+  <section class="dashboard" id="dashboard" hidden>
+    <div class="dashboard-top"><div><div class="eyebrow" id="dashboardRole">BUYER WORKSPACE</div><h1>Welcome back, <span id="welcomeName">Student</span>.</h1><p>Your campus marketplace, all in one place.</p></div><div class="dashboard-top-actions"><button class="outline-button admin-entry" id="adminEntry" data-panel="admin" hidden>Admin Center</button><button class="outline-button" data-action="logout">Log out</button></div></div>
+    <div class="dashboard-shortcuts" id="buyerTools">
+      <button class="shortcut-card" data-panel="explore"><span>⌕</span><b>Explore products</b><small>Find what you need</small></button>
+      <button class="shortcut-card" data-panel="orders"><span>▤</span><b>My orders</b><small>Track purchases</small></button>
+      <button class="shortcut-card" data-panel="notifications"><span>♧</span><b>Notifications</b><small>Updates and alerts</small></button>
+    </div>
+    <div class="dashboard-shortcuts" id="sellerTools" hidden><button class="shortcut-card" data-panel="sell"><span>＋</span><b>Add a product</b><small>Create a listing</small></button><button class="shortcut-card" data-panel="sell"><span>▣</span><b>My shop</b><small>Manage listings</small></button></div>
+    <div class="dashboard-content"><div class="dashboard-panel-head"><div><div class="eyebrow">ZIKI W ACCOUNT</div><h2 id="panelHeading">Your dashboard</h2></div></div>
+      <section class="dashboard-panel" id="panel-home"><div class="welcome-card"><div><b>One campus. Many possibilities.</b><p>Browse student shops, discover services or start selling when you're ready.</p><button class="primary-button" data-panel="explore">Explore marketplace ↗</button></div><span>✳</span></div><h3>Quick access</h3><div class="quick-links"><button data-panel="orders">View orders →</button><button data-panel="profile">My profile →</button><button data-panel="notifications">Notifications →</button></div></section>
+      <section class="dashboard-panel" id="panel-explore" hidden><div class="empty-state"><span>⌕</span><h3>Explore the marketplace</h3><p>Browse products and services listed by the UNIZIK community.</p><button class="secondary-button" data-panel="home">Back to dashboard</button></div></section>
+      <section class="dashboard-panel" id="panel-orders" hidden><div class="empty-state"><span>▤</span><h3>No orders yet</h3><p>Your purchases and order updates will appear here.</p></div></section>
+      <section class="dashboard-panel" id="panel-sell" hidden><h3>Create a product listing</h3><p class="muted-copy">Create a listing for review. Approved listings appear in the marketplace.</p><form id="listingForm" class="listing-form"><label>Product name<input id="listingName" placeholder="e.g. Thrift denim jacket" required></label><label>Price in naira<input id="listingPrice" type="number" min="1" placeholder="e.g. 8500" required></label><label>Category<select id="listingCategory"><option>Fashion & Thrift</option><option>Food & Drinks</option><option>Hair & Beauty</option><option>Gadgets</option><option>Hostel Essentials</option><option>Student Services</option></select></label><div class="listing-image-field"><label for="listingImages">Product pictures</label><input type="file" id="listingImages" accept="image/*" multiple><div id="imagePreview" class="image-preview"></div><small>You can select up to 5 product pictures.</small></div><button class="primary-button" type="submit">Submit listing +</button></form><h3>Your listings</h3><div id="listingList"></div><div class="ad-buy-card"><div><b>Want more students to see your product?</b><p>Paid sponsored placements will be managed through ZIKI W AdSpace.</p></div><button class="secondary-button" type="button" data-action="advert">Preview AdSpace</button></div></section>
+      <section class="dashboard-panel" id="panel-profile" hidden><div class="profile-card"><div class="profile-avatar">Z</div><div><b id="profileName">Student</b><p id="profileEmail"></p><small>UNIZIK community account</small><p id="sellerStatusText"></p><button class="secondary-button" id="requestSeller">Activate seller mode</button><button class="secondary-button" id="founderSetup">Founder setup</button></div></div></section>
+      <section class="dashboard-panel" id="panel-notifications" hidden><div class="empty-state"><span>♧</span><h3>You're all caught up</h3><p>Order updates, seller messages, advert approvals and account notices will appear here.</p></div></section>
+      <section class="dashboard-panel" id="panel-admin" hidden><div class="admin-intro"><b>Founder & Admin Center</b><p>Manage listings, adverts and marketplace announcements. Access is enforced by database permissions.</p></div><div class="admin-grid"><article><b>Pending listings</b><div id="adminListings">Loading…</div></article><article><b>AdSpace adverts</b><div id="adminAds">Loading…</div></article><article><b>Send announcement</b><input id="announcementTitle" placeholder="Announcement title"><input id="announcementBody" placeholder="Message"><button class="secondary-button" id="sendAnnouncement">Publish</button></article><article><b>Membership</b><small>₦500 per 30 days after the first 100 verified students.</small></article><article><b>Account moderation</b><small>Use the Supabase dashboard for account-level enforcement until moderation tools are enabled.</small></article><article><b>Orders & disputes</b><div id="adminOrders">Loading…</div></article></div></section>
+    </div>
+  </section>
+  <nav class="bottom-nav" id="bottomNav" hidden aria-label="Account navigation"><button class="active" data-panel="home"><span>⌂</span>Home</button><button data-panel="explore"><span>⌕</span>Explore</button><button data-panel="orders"><span>▤</span>Orders</button><button data-panel="sell"><span>＋</span>Sell</button><button data-panel="profile"><span>◉</span>Profile</button></nav>
+  <div class="modal-backdrop" id="advertModal" aria-hidden="true"><div class="advert-modal" role="dialog" aria-modal="true"><button class="modal-close" id="closeAdvert" aria-label="Close advert">×</button><div class="eyebrow">ZIKI W ADSPACE · SPONSORED</div><h2 id="advertModalTitle">Advert title</h2><p id="advertModalBody"></p><small id="advertModalSeller"></small><p class="muted-copy">Advert placements are subject to ZIKI W review and scheduling.</p></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
